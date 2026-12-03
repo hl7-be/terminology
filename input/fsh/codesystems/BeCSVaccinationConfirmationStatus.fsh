@@ -2,7 +2,7 @@ CodeSystem: BeCSVaccinationConfirmationStatus
 Id: be-cs-vaccination-confirmation-status
 Title: "BeCSVaccinationConfirmationStatus"
 Description: "Vaccination status Code System."
-//* ^url = "https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-confirmation-status"
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-confirmation-status"
 
 * ^status = #draft
 * ^experimental = false

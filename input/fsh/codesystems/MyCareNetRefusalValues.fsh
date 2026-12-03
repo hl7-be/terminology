@@ -12,7 +12,7 @@ NIC(Nationaal Intermutualistisch College)/CIN(Collège Intermutualiste National.
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact"
 * ^extension[=].valueRelatedArtifact.type = #predecessor
 * ^extension[=].valueRelatedArtifact.resource = "https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/refusal-values"
-// * ^url = "https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/refusal-values"
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/refusal-values"
 * ^status = #active
 * ^experimental = false
 * ^caseSensitive = true

@@ -2,7 +2,7 @@ CodeSystem: BeCSVaccineAdministrationRoute
 Id: be-cs-vaccination-administration-route
 Title: "BeCSVaccineAdministrationRoute"
 Description: "Vaccine Administration Route"
-// * ^url = "https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-administration-route"
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-administration-route"
 
 * ^status = #draft
 * ^experimental = false
