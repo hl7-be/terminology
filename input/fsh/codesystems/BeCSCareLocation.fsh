@@ -3,11 +3,8 @@ Id: be-cs-care-location
 Title: "BeCSCareLocation"
 Description: "Care Location Code System"
 
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/be-cs-care-location"
 * ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact"
-* ^extension[=].valueRelatedArtifact.type = #predecessor
-* ^extension[=].valueRelatedArtifact.resource = "https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-care-location"
-
-* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact"
 * ^extension[=].valueRelatedArtifact.type = #predecessor
 * ^extension[=].valueRelatedArtifact.resource = "https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/be-cs-care-location"
 
@@ -17,7 +14,7 @@ Description: "Care Location Code System"
 * ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete
-* ^count = 24
+* ^count = 23
 
 * #hospital "Hospital"
 * #hospital ^designation[0].language = #fr-BE
@@ -44,11 +41,6 @@ Description: "Care Location Code System"
 * #workplace ^designation[=].value = "Au cabinet"
 * #workplace ^designation[+].language = #nl-BE
 * #workplace ^designation[=].value = "In het kantoor"
-* #patient-workplace "Patient workplace"
-* #patient-workplace ^designation[0].language = #fr-BE
-* #patient-workplace ^designation[=].value = "Lieu de travail du patient"
-* #patient-workplace ^designation[+].language = #nl-BE
-* #patient-workplace ^designation[=].value = "Werkplek van de patiënt"
 * #medical-center "Medical center"
 * #medical-center ^designation[0].language = #fr-BE
 * #medical-center ^designation[=].value = "En maison médicale"

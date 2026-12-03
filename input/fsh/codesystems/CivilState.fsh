@@ -2,6 +2,7 @@ CodeSystem: CivilState
 Id: cd-civilstate
 Title: "BeCdCivilState"
 Description: "Civil state in Belgium."
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-civilstate"
 * ^status = #active
 * ^experimental = false
 * ^caseSensitive = false

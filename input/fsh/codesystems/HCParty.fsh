@@ -2,6 +2,7 @@ CodeSystem: HCParty
 Id: cd-hcparty
 Title: "BeCdHcParty"
 Description: "healthcare party in Belgium."
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-hcparty"
 * ^status = #active
 * ^experimental = false
 * ^caseSensitive = true

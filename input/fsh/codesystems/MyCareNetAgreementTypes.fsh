@@ -2,6 +2,7 @@ CodeSystem: MyCareNetAgreementTypes
 Id: agreement-types
 Title: "CodeSystem agreement types"
 Description: "Agreement types for MyCareNet flows. Not all codes are defined here, a full list can be found on mycarenet.be"
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/agreement-types"
 * ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-wg"
 * ^extension[=].valueCode = #fhir
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm"

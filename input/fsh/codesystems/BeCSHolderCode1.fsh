@@ -11,7 +11,7 @@ Description: "see http://www.securimed.eu/fr/tiers-payant/codes-dassurabilite"
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact"
 * ^extension[=].valueRelatedArtifact.type = #predecessor
 * ^extension[=].valueRelatedArtifact.resource = "https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/be-cs-holder-code-1"
-// * ^url = "https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/be-cs-holder-code-1"
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/be-cs-holder-code-1"
 
 * ^status = #active
 * ^experimental = false

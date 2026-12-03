@@ -2,7 +2,7 @@ CodeSystem: BeCSVaccinationStatusReason
 Id: be-cs-vaccination-status-reason
 Title: "BeCSStatusReason"
 Description: "Vaccination reason status Code System."
-// * ^url = "https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-status-reason"
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-status-reason"
 
 * ^status = #draft
 * ^experimental = false

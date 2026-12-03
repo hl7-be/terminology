@@ -2,6 +2,7 @@ CodeSystem: BeCSSpeechTherapyPathologySituationCode
 Id: be-cs-speech-therapy-pathology-situation-code
 Title: "Speech Therapy Pathology Situation code"
 Description: "Texte de la nomenclature (Article 36, par. 2)"
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-speech-therapy-pathology-situation-code"
 * ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-wg"
 * ^extension[=].valueCode = #fhir
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm"
