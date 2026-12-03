@@ -50,7 +50,7 @@ Description: "Codes as defined by the NIHDI. Dutch translations are expected for
 * SNOMED_CT#278897004
 // * SNOMED_CT#278897004 ^designation[0].language = #fr-BE
 // * SNOMED_CT#278897004 ^designation[=].value = "(WATERLOW) Echelle d'évaluation du risque d'escarre"
-// * SNOMED_CT#763259004
+* SNOMED_CT#763259004
 // * SNOMED_CT#763259004 ^designation[0].language = #fr-BE
 // * SNOMED_CT#763259004 ^designation[=].value = "(DAS) Score d'activité de la polyarthrite rhumatoïde"
 * SNOMED_CT#273364009
