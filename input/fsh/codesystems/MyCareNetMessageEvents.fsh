@@ -8,9 +8,6 @@ Description: "Message events for MyCareNet flows.Not all codes are defined here,
 * ^extension[=].valueInteger = 1
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status"
 * ^extension[=].valueCode = #trial-use
-* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact"
-* ^extension[=].valueRelatedArtifact.type = #predecessor
-* ^extension[=].valueRelatedArtifact.resource = "https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/message-events"
 * ^url = "https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/message-events"
 
 * ^status = #active
