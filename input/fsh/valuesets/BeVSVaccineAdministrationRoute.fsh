@@ -15,3 +15,7 @@ Description: "Vaccine Administration Route"
 
 * include codes from system BeCSVaccineAdministrationRoute
 * $v3-NullFlavor#OTH
+* $v3-NullFlavor#OTH ^designation[0].language = #nl-BE
+* $v3-NullFlavor#OTH ^designation[=].value = "Andere"
+* $v3-NullFlavor#OTH ^designation[+].language = #fr-BE
+* $v3-NullFlavor#OTH ^designation[=].value = "Autre"
