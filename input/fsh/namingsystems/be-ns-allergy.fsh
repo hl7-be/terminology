@@ -12,6 +12,9 @@ Description: "Naming system for unique identifiers assigned to AllergyIntoleranc
 * kind = #identifier
 * date = 2026-06-01T00:00:00Z
 
-* uniqueId.type = #uri
-* uniqueId.value = "https://www.ehealth.fgov.be/standards/fhir/allergy/NamingSystem/be-ns-allergy"
-* uniqueId.preferred = true
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/allergy/NamingSystem/be-ns-allergy"
+* uniqueId[=].preferred = true
+* uniqueId[+].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/terminology/NamingSystem/be-ns-allergy"
+* uniqueId[=].preferred = false

@@ -21,6 +21,9 @@ Usage: #definition
 * contact[=].telecom.use = #work
 * description = "Naming System - Nihdi - Professional"
 * jurisdiction = urn:iso:std:iso:3166#BE "Belgium"
-* uniqueId.type = #uri
-* uniqueId.value = "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/nihdi-professional"
-* uniqueId.preferred = true
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/nihdi-professional"
+* uniqueId[=].preferred = true
+* uniqueId[+].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/terminology/NamingSystem/be-ns-nihdi-professional"
+* uniqueId[=].preferred = false

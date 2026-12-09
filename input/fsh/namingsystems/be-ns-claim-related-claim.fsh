@@ -22,6 +22,9 @@ Description: "Naming system for unique identifiers assigned to claims related to
 * kind = #identifier
 * date = 2024-06-01
 
-* uniqueId.type = #uri
-* uniqueId.value = "https://www.ehealth.fgov.be/standards/fhir/mycarenet/NamingSystem/be-ns-claim-related-claim"
-* uniqueId.preferred = true
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/mycarenet/NamingSystem/be-ns-claim-related-claim"
+* uniqueId[=].preferred = true
+* uniqueId[+].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/terminology/NamingSystem/be-ns-claim-related-claim"
+* uniqueId[=].preferred = false

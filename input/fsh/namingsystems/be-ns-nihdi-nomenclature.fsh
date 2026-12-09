@@ -21,6 +21,9 @@ Usage: #definition
 * contact[=].telecom.use = #work
 * description = "NIHDI nomenclature (RIZIV-INAMI)"
 * jurisdiction = urn:iso:std:iso:3166#BE "Belgium"
-* uniqueId.type = #uri
-* uniqueId.value = "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/be-ns-nihdi-nomenclature"
-* uniqueId.preferred = true
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/be-ns-nihdi-nomenclature"
+* uniqueId[=].preferred = true
+* uniqueId[+].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/terminology/NamingSystem/be-ns-nihdi-nomenclature"
+* uniqueId[=].preferred = false

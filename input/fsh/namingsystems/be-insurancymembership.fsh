@@ -21,6 +21,9 @@ Usage: #definition
 * contact[=].telecom.use = #work
 * description = "Membership number of a patient with an insurance organization"
 * jurisdiction = urn:iso:std:iso:3166#BE "Belgium"
-* uniqueId.type = #uri
-* uniqueId.value = "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/insurancymembership"
-* uniqueId.preferred = true
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/insurancymembership"
+* uniqueId[=].preferred = true
+* uniqueId[+].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/terminology/NamingSystem/be-insurancymembership"
+* uniqueId[=].preferred = false
