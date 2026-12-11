@@ -5,7 +5,7 @@ Description: "Contact person in Belgium."
 * ^url = "https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-contact-person"
 * ^status = #active
 * ^experimental = false
-* ^caseSensitive = false
+* ^caseSensitive = true
 * ^content = #complete
 * ^count = 23
 * #father "father"

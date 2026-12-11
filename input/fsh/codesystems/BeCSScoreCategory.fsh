@@ -7,7 +7,7 @@ Description: "Score Category"
 * ^extension[=].valueInteger = 1
 * ^status = #active
 * ^experimental = false
-* ^caseSensitive = false
+* ^caseSensitive = true
 * ^content = #complete
 * ^count = 3
 * #risk "Risk score" "Risk score"

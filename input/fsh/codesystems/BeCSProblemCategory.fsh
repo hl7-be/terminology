@@ -7,7 +7,7 @@ Description: "Problem Category"
 * ^extension[=].valueInteger = 1
 * ^status = #active
 * ^experimental = false
-* ^caseSensitive = false
+* ^caseSensitive = true
 * ^content = #complete
 * ^count = 7
 * #diagnosis "Diagnosis" "A disease identified from a clinical reasoning, based on pathological and physiological ascertainments"

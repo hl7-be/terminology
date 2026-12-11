@@ -7,7 +7,7 @@ Description: "Problem Origin Type"
 * ^extension[=].valueInteger = 1
 * ^status = #active
 * ^experimental = false
-* ^caseSensitive = false
+* ^caseSensitive = true
 * ^content = #complete
 * ^count = 4
 * #referral "Referral order" "Following a referral order"

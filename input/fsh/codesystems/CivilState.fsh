@@ -5,7 +5,7 @@ Description: "Civil state in Belgium."
 * ^url = "https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-civilstate"
 * ^status = #active
 * ^experimental = false
-* ^caseSensitive = false
+* ^caseSensitive = true
 * ^content = #complete
 * ^count = 12
 * #10 "Unmarried"

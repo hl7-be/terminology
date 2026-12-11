@@ -7,7 +7,7 @@ Description: "Codes as defined initially by the NIHDI. Dutch translations were n
 * ^extension[=].valueInteger = 1
 * ^status = #active
 * ^experimental = false
-* ^caseSensitive = false
+* ^caseSensitive = true
 * ^content = #complete
 * ^count = 18
 * #ADBB "Alarm distress baby scale" "Alarm distress baby scale"
