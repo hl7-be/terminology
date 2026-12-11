@@ -21,6 +21,9 @@ Usage: #definition
 * contact[=].telecom.use = #work
 * description = "Naming System - Product Manufacturer"
 * jurisdiction = urn:iso:std:iso:3166#BE "Belgium"
-* uniqueId.type = #uri
-* uniqueId.value = "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/product-manufacturer"
-* uniqueId.preferred = true
+* uniqueId[0].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/product-manufacturer"
+* uniqueId[=].preferred = true
+* uniqueId[+].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/terminology/NamingSystem/be-ns-product-manufacturer"
+* uniqueId[=].preferred = false

@@ -24,6 +24,9 @@ Usage: #definition
 * uniqueId[0].type = #uri
 * uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/core/NamingSystem/ehp"
 * uniqueId[=].preferred = true
+* uniqueId[+].type = #uri
+* uniqueId[=].value = "https://www.ehealth.fgov.be/standards/fhir/terminology/NamingSystem/be-ehp"
+* uniqueId[=].preferred = false
 * uniqueId[+].type = #oid
 * uniqueId[=].value = "2.16.840.1.113883.3.6777.5.6"
 * uniqueId[=].preferred = false
