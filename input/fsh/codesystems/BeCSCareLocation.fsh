@@ -3,15 +3,7 @@ Id: be-cs-care-location
 Title: "BeCSCareLocation"
 Description: "Care Location Code System"
 
-* ^extension[0].url = "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact"
-* ^extension[=].valueRelatedArtifact.type = #predecessor
-* ^extension[=].valueRelatedArtifact.resource = "https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-care-location"
-
-* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact"
-* ^extension[=].valueRelatedArtifact.type = #predecessor
-* ^extension[=].valueRelatedArtifact.resource = "https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/be-cs-care-location"
-
-
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/be-cs-care-location"
 
 * ^status = #active
 * ^experimental = false

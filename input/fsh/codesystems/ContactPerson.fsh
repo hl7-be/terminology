@@ -2,14 +2,12 @@ CodeSystem: ContactPerson
 Id: cd-contact-person
 Title: "BeCdContactPerson"
 Description: "Contact person in Belgium."
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-contact-person"
 * ^status = #active
 * ^experimental = false
 * ^caseSensitive = false
 * ^content = #complete
 * ^count = 23
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact"
-* ^extension.valueRelatedArtifact.type = #predecessor
-* ^extension.valueRelatedArtifact.resource = "https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-contact-person"
 * #father "father"
 * #father ^designation.language = #en
 * #father ^designation.value = "father"

@@ -2,7 +2,7 @@ CodeSystem: BeCSVaccineAdministrationRoute
 Id: be-cs-vaccination-administration-route
 Title: "BeCSVaccineAdministrationRoute"
 Description: "Vaccine Administration Route"
-// * ^url = "https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-administration-route"
+* ^url = "https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-administration-route"
 
 * ^status = #draft
 * ^experimental = false
@@ -11,9 +11,6 @@ Description: "Vaccine Administration Route"
 
 * ^content = #complete
 * ^count = 7
-* ^extension.url = "http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact"
-* ^extension.valueRelatedArtifact.type = #predecessor
-* ^extension.valueRelatedArtifact.resource = "https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-administration-route"
 * #IM "Intramuscular"
 * #IM ^designation[0].language = #fr-BE
 * #IM ^designation[=].value = "Intramusculaire"
