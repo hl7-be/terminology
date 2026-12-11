@@ -1,0 +1,21 @@
+{
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/terminology/ImplementationGuide/hl7.fhir.be.terminology",
+  "name" : "BeTerminology",
+  "title" : "HL7 Belgium terminology Implementation Guide (IG)",
+  "description" : "HL7 Belgium terminology Implementation Guide (IG).",
+  "ig-date" : "2026-12-11",
+  "status" : "active",
+  "package-id" : "hl7.fhir.be.terminology",
+  "ig-ver" : "1.0.0",
+  "date" : "Fri, 11 Dec, 2026 05:33:37 +0000",
+  "dateISO8601" : "2026-12-11T05:33:37+00:00",
+  "errs" : 72,
+  "warnings" : 5,
+  "hints" : 14,
+  "broken-links" : 0,
+  "suppressed-hints" : 0,
+  "suppressed-warnings" : 143,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 705484544
+}

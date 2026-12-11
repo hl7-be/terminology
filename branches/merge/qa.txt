@@ -1,0 +1,515 @@
+BeTerminology : Validation Results
+=========================================
+
+err = 72, warn = 5, info = 14, broken links = 0
+IG Publisher Version: 3.0.11
+Generated Fri Dec 11 05:36:21 UTC 2026. FHIR version 4.0.1 for hl7.fhir.be.terminology#1.0.0 (canonical = https://www.ehealth.fgov.be/standards/fhir/terminology)
+ Build Errors : 0 / 2 / 0
+ /work/fsh-generated/resources/CodeSystem-agreement-errors : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-agreement-types : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-annex-types : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-bodysite : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-care-location : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-claim-exemption-code : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-claim-norm-code : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-claim-transplantation-code : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-holder-code-1 : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-holder-code-2 : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-hospital-service-cd : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-input-type : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-manual-input-justification : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-media-type : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-vignette-use-justification : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-problem-category : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-problem-origin-type : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-requester-norm : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-score : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-score-category : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-speech-therapy-pathology-situation-code : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-treatment-reason : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-vaccination-administration-route : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-vaccination-confirmation-status : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-vaccination-status-reason : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-vaccine-code : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-be-cs-vaccine-target-disease : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-cd-civilstate : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-cd-contact-person : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-cd-fed-country : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-cd-hcparty : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-decision-values : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-message-events : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-nihdi-physiotherapy-pathologysituationcode : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-refusal-values : 2 / 1 / 1
+ /work/fsh-generated/resources/CodeSystem-waitingforinformation-values : 2 / 1 / 1
+ /work/fsh-generated/resources/ConceptMap-BeCMISOToothSnomedCT : 0 / 3 / 3
+ /work/fsh-generated/resources/ImplementationGuide-hl7.fhir.be.terminology : 0 / 0 / 1
+ /work/fsh-generated/resources/NamingSystem-be-cbe : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-ehp : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-insurancenumber : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-insurancymembership : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-nihdi : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-ns-allergy : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-ns-claim-related-claim : 0 / 3 / 1
+ /work/fsh-generated/resources/NamingSystem-be-ns-nihdi-nomenclature : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-ns-nihdi-organization : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-ns-nihdi-professional : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-ns-one-vaccination : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-ns-product-manufacturer : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-ns-vaccinnet-vaccinecode : 0 / 1 / 1
+ /work/fsh-generated/resources/NamingSystem-be-ssin : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-allergyintolerancecode : 0 / 2 / 3
+ /work/fsh-generated/resources/ValueSet-be-causativeagent : 0 / 2 / 3
+ /work/fsh-generated/resources/ValueSet-be-civilstate : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-exposureroute : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-noallergy : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-riskmanifestation : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-allergyintolerance-type : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-basic-laterality : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-body-topography : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-bodysite : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-care-location : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-cd-hcparty : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-claim-exemption-code : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-claim-norm-code : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-claim-transplantation-code : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-contact-person : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-decision-values : 0 / 2 / 2
+ /work/fsh-generated/resources/ValueSet-be-vs-eagreementerrors : 0 / 2 / 2
+ /work/fsh-generated/resources/ValueSet-be-vs-gender-at-birth : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-holder-code-1 : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-holder-code-2 : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-hospital-service-cd : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-id-doc-input-type : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-id-doc-manual-input-justification : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-id-doc-media-type : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-id-doc-vignette-use-justification : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-laterality : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-patient-relationship-type : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-problem-category : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-problem-code : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-problem-disease-course : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-problem-origin-type : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-reaction-manifestation-code : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-requester-norm : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-score : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-scorecategory : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-severity : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-speech-therapy-pathology-situation-code : 0 / 1 / 2
+ /work/fsh-generated/resources/ValueSet-be-vs-toothnumber-bodysite : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-treatment-reason : 0 / 1 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-vaccination-administration-route : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-vaccination-bodysite : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-vaccination-confirmation-status : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-vaccination-product : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-vaccination-reason-code : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-vaccination-status-reason : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-vaccine-code : 0 / 2 / 1
+ /work/fsh-generated/resources/ValueSet-be-vs-vaccine-target-disease : 0 / 2 / 2
+ /work/fsh-generated/resources/ValueSet-eagreementadjudicationreason : 0 / 2 / 3
+ /work/fsh-generated/resources/ValueSet-eagreementmessage : 0 / 4 / 2
+ /work/fsh-generated/resources/ValueSet-eagreementproductorservice : 0 / 2 / 4
+</table>
+
+== n/a ==
+WARNING: ImplementationGuide: The IG's repository has 2 scripts or programs in sub-folders: utils/compare-expansions.py, utils/deploy/bundle_upload.py. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+WARNING: en/ValueSet-be-vs-body-topography.html#/html/body/div/div/div/div/div/div/div/ul/li/a at Line 292, column 10: The link 'https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-body-topography' for "https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-body-topography" is a canonical link and is therefore unsafe with regard to versions
+
+
+== fsh-generated/resources/CodeSystem-agreement-errors.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/agreement-errors'): Conformance resource /work/fsh-generated/resources/CodeSystem-agreement-errors.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/agreement-errors) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/agreement-errors). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-agreement-errors: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/agreement-errors vs https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/agreement-errors
+
+
+== fsh-generated/resources/CodeSystem-agreement-types.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/agreement-types'): Conformance resource /work/fsh-generated/resources/CodeSystem-agreement-types.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/agreement-types) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/agreement-types). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-agreement-types: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/agreement-types vs https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/agreement-types
+
+
+== fsh-generated/resources/CodeSystem-annex-types.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/annex-types'): Conformance resource /work/fsh-generated/resources/CodeSystem-annex-types.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/annex-types) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/annex-types). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-annex-types: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/annex-types vs https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/annex-types
+
+
+== fsh-generated/resources/CodeSystem-be-cs-bodysite.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-bodysite'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-bodysite.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-bodysite) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-bodysite). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-bodysite: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-bodysite vs https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-bodysite
+
+
+== fsh-generated/resources/CodeSystem-be-cs-care-location.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/be-cs-care-location'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-care-location.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-care-location) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/be-cs-care-location). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-care-location: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-care-location vs https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/be-cs-care-location
+
+
+== fsh-generated/resources/CodeSystem-be-cs-claim-exemption-code.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-exemption-code'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-claim-exemption-code.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-claim-exemption-code) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-exemption-code). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-claim-exemption-code: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-claim-exemption-code vs https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-exemption-code
+
+
+== fsh-generated/resources/CodeSystem-be-cs-claim-norm-code.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-norm-code'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-claim-norm-code.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-claim-norm-code) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-norm-code). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-claim-norm-code: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-claim-norm-code vs https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-norm-code
+
+
+== fsh-generated/resources/CodeSystem-be-cs-claim-transplantation-code.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-transplantation-code'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-claim-transplantation-code.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-claim-transplantation-code) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-transplantation-code). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-claim-transplantation-code: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-claim-transplantation-code vs https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-transplantation-code
+
+
+== fsh-generated/resources/CodeSystem-be-cs-holder-code-1.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/be-cs-holder-code-1'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-holder-code-1.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-holder-code-1) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/be-cs-holder-code-1). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-holder-code-1: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-holder-code-1 vs https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/be-cs-holder-code-1
+
+
+== fsh-generated/resources/CodeSystem-be-cs-holder-code-2.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/be-cs-holder-code-2'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-holder-code-2.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-holder-code-2) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/be-cs-holder-code-2). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-holder-code-2: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-holder-code-2 vs https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/be-cs-holder-code-2
+
+
+== fsh-generated/resources/CodeSystem-be-cs-hospital-service-cd.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-hospital-service-cd'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-hospital-service-cd.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-hospital-service-cd) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-hospital-service-cd). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-hospital-service-cd: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-hospital-service-cd vs https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-hospital-service-cd
+
+
+== fsh-generated/resources/CodeSystem-be-cs-id-doc-input-type.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-input-type'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-input-type.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-id-doc-input-type) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-input-type). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-input-type: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-id-doc-input-type vs https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-input-type
+
+
+== fsh-generated/resources/CodeSystem-be-cs-id-doc-manual-input-justification.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-manual-input-justification'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-manual-input-justification.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-id-doc-manual-input-justification) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-manual-input-justification). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-manual-input-justification: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-id-doc-manual-input-justification vs https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-manual-input-justification
+
+
+== fsh-generated/resources/CodeSystem-be-cs-id-doc-media-type.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-media-type'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-media-type.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-id-doc-media-type) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-media-type). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-media-type: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-id-doc-media-type vs https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-media-type
+
+
+== fsh-generated/resources/CodeSystem-be-cs-id-doc-vignette-use-justification.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-vignette-use-justification'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-vignette-use-justification.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-id-doc-vignette-use-justification) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-vignette-use-justification). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-id-doc-vignette-use-justification: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-id-doc-vignette-use-justification vs https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-vignette-use-justification
+
+
+== fsh-generated/resources/CodeSystem-be-cs-problem-category.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-problem-category'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-problem-category.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-problem-category) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-problem-category). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-problem-category: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-problem-category vs https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-problem-category
+
+
+== fsh-generated/resources/CodeSystem-be-cs-problem-origin-type.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-problem-origin-type'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-problem-origin-type.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-problem-origin-type) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-problem-origin-type). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-problem-origin-type: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-problem-origin-type vs https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-problem-origin-type
+
+
+== fsh-generated/resources/CodeSystem-be-cs-requester-norm.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-requester-norm'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-requester-norm.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-requester-norm) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-requester-norm). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-requester-norm: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-requester-norm vs https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-requester-norm
+
+
+== fsh-generated/resources/CodeSystem-be-cs-score.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-score'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-score.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-score) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-score). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-score: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-score vs https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-score
+
+
+== fsh-generated/resources/CodeSystem-be-cs-score-category.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-score-category'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-score-category.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-score-category) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-score-category). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-score-category: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-score-category vs https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-score-category
+
+
+== fsh-generated/resources/CodeSystem-be-cs-speech-therapy-pathology-situation-code.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-speech-therapy-pathology-situation-code'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-speech-therapy-pathology-situation-code.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-speech-therapy-pathology-situation-code) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-speech-therapy-pathology-situation-code). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-speech-therapy-pathology-situation-code: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-speech-therapy-pathology-situation-code vs https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-speech-therapy-pathology-situation-code
+
+
+== fsh-generated/resources/CodeSystem-be-cs-treatment-reason.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-treatment-reason'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-treatment-reason.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-treatment-reason) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-treatment-reason). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-treatment-reason: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-treatment-reason vs https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-treatment-reason
+
+
+== fsh-generated/resources/CodeSystem-be-cs-vaccination-administration-route.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-administration-route'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-vaccination-administration-route.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-vaccination-administration-route) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-administration-route). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-vaccination-administration-route: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-vaccination-administration-route vs https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-administration-route
+
+
+== fsh-generated/resources/CodeSystem-be-cs-vaccination-confirmation-status.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-confirmation-status'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-vaccination-confirmation-status.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-vaccination-confirmation-status) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-confirmation-status). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-vaccination-confirmation-status: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-vaccination-confirmation-status vs https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-confirmation-status
+
+
+== fsh-generated/resources/CodeSystem-be-cs-vaccination-status-reason.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-status-reason'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-vaccination-status-reason.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-vaccination-status-reason) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-status-reason). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-vaccination-status-reason: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-vaccination-status-reason vs https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-status-reason
+
+
+== fsh-generated/resources/CodeSystem-be-cs-vaccine-code.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccine-code'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-vaccine-code.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-vaccine-code) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccine-code). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-vaccine-code: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-vaccine-code vs https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccine-code
+
+
+== fsh-generated/resources/CodeSystem-be-cs-vaccine-target-disease.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccine-target-disease'): Conformance resource /work/fsh-generated/resources/CodeSystem-be-cs-vaccine-target-disease.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-vaccine-target-disease) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccine-target-disease). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-be-cs-vaccine-target-disease: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/be-cs-vaccine-target-disease vs https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccine-target-disease
+
+
+== fsh-generated/resources/CodeSystem-cd-civilstate.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-civilstate'): Conformance resource /work/fsh-generated/resources/CodeSystem-cd-civilstate.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/cd-civilstate) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-civilstate). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-cd-civilstate: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/cd-civilstate vs https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-civilstate
+
+
+== fsh-generated/resources/CodeSystem-cd-contact-person.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-contact-person'): Conformance resource /work/fsh-generated/resources/CodeSystem-cd-contact-person.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/cd-contact-person) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-contact-person). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-cd-contact-person: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/cd-contact-person vs https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-contact-person
+
+
+== fsh-generated/resources/CodeSystem-cd-fed-country.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-fed-country'): Conformance resource /work/fsh-generated/resources/CodeSystem-cd-fed-country.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/cd-fed-country) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-fed-country). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-cd-fed-country: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/cd-fed-country vs https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-fed-country
+
+
+== fsh-generated/resources/CodeSystem-cd-hcparty.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-hcparty'): Conformance resource /work/fsh-generated/resources/CodeSystem-cd-hcparty.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/cd-hcparty) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-hcparty). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-cd-hcparty: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/cd-hcparty vs https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-hcparty
+
+
+== fsh-generated/resources/CodeSystem-decision-values.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/decision-values'): Conformance resource /work/fsh-generated/resources/CodeSystem-decision-values.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/decision-values) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/decision-values). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-decision-values: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/decision-values vs https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/decision-values
+
+
+== fsh-generated/resources/CodeSystem-message-events.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/message-events'): Conformance resource /work/fsh-generated/resources/CodeSystem-message-events.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/message-events) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/message-events). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-message-events: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/message-events vs https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/message-events
+
+
+== fsh-generated/resources/CodeSystem-nihdi-physiotherapy-pathologysituationcode.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/nihdi-physiotherapy-pathologysituationcode'): Conformance resource /work/fsh-generated/resources/CodeSystem-nihdi-physiotherapy-pathologysituationcode.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/nihdi-physiotherapy-pathologysituationcode) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/nihdi-physiotherapy-pathologysituationcode). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-nihdi-physiotherapy-pathologysituationcode: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/nihdi-physiotherapy-pathologysituationcode vs https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/nihdi-physiotherapy-pathologysituationcode
+
+
+== fsh-generated/resources/CodeSystem-refusal-values.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/refusal-values'): Conformance resource /work/fsh-generated/resources/CodeSystem-refusal-values.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/refusal-values) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/refusal-values). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-refusal-values: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/refusal-values vs https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/refusal-values
+
+
+== fsh-generated/resources/CodeSystem-waitingforinformation-values.json ==
+ERROR: CodeSystem.where(url = 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/waitingforinformation-values'): Conformance resource /work/fsh-generated/resources/CodeSystem-waitingforinformation-values.json - the canonical URL (https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/waitingforinformation-values) does not match the URL (https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/waitingforinformation-values). Use the special-url parameter if you really mean for it not to match
+ERROR: /work/fsh-generated/resources/CodeSystem-waitingforinformation-values: URL Mismatch https://www.ehealth.fgov.be/standards/fhir/terminology/CodeSystem/waitingforinformation-values vs https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/waitingforinformation-values
+
+
+== fsh-generated/resources/ConceptMap-BeCMISOToothSnomedCT.json ==
+WARNING: ConceptMap/BeCMISOToothSnomedCT: ConceptMap.source.ofType(uri): No definition could be found for URL value 'https://www.iso.org/standard/68292.html'
+WARNING: ConceptMap/BeCMISOToothSnomedCT: ConceptMap.group[0].source: No definition could be found for URL value 'https://www.iso.org/standard/68292.html'
+WARNING: ConceptMap/BeCMISOToothSnomedCT: ConceptMap.group[1].source: No definition could be found for URL value 'https://www.iso.org/standard/68292.html'
+INFORMATION: ConceptMap/BeCMISOToothSnomedCT: ConceptMap.group[0].target: Target Code System http://snomed.info/sct is only supported on the terminology server, so the target codes are not validated for performance reasons
+INFORMATION: ConceptMap/BeCMISOToothSnomedCT: ConceptMap.group[1].target: Target Code System http://snomed.info/sct is only supported on the terminology server, so the target codes are not validated for performance reasons
+
+
+== fsh-generated/resources/ImplementationGuide-hl7.fhir.be.terminology.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-cbe.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-ehp.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-insurancenumber.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-insurancymembership.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-nihdi.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-ns-allergy.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-ns-claim-related-claim.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-ns-nihdi-nomenclature.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-ns-nihdi-organization.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-ns-nihdi-professional.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-ns-one-vaccination.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-ns-product-manufacturer.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-ns-vaccinnet-vaccinecode.json ==
+
+
+== fsh-generated/resources/NamingSystem-be-ssin.json ==
+
+
+== fsh-generated/resources/ValueSet-be-allergyintolerancecode.json ==
+INFORMATION: ValueSet.where(id = 'be-allergyintolerancecode'): The value set expansion is too large, and only a subset has been displayed
+
+
+== fsh-generated/resources/ValueSet-be-causativeagent.json ==
+INFORMATION: ValueSet.where(id = 'be-causativeagent'): The value set expansion is too large, and only a subset has been displayed
+
+
+== fsh-generated/resources/ValueSet-be-civilstate.json ==
+
+
+== fsh-generated/resources/ValueSet-be-exposureroute.json ==
+
+
+== fsh-generated/resources/ValueSet-be-noallergy.json ==
+
+
+== fsh-generated/resources/ValueSet-be-riskmanifestation.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-allergyintolerance-type.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-basic-laterality.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-body-topography.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-bodysite.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-care-location.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-cd-hcparty.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-claim-exemption-code.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-claim-norm-code.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-claim-transplantation-code.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-contact-person.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-decision-values.json ==
+INFORMATION: ValueSet/be-vs-decision-values: ValueSet.compose.include[0]: The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/decision-values' which has status 'fragment'
+
+
+== fsh-generated/resources/ValueSet-be-vs-eagreementerrors.json ==
+INFORMATION: ValueSet/be-vs-eagreementerrors: ValueSet.compose.include[0]: The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/agreement-errors' which has status 'fragment'
+
+
+== fsh-generated/resources/ValueSet-be-vs-gender-at-birth.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-holder-code-1.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-holder-code-2.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-hospital-service-cd.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-id-doc-input-type.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-id-doc-manual-input-justification.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-id-doc-media-type.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-id-doc-vignette-use-justification.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-laterality.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-patient-relationship-type.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-problem-category.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-problem-code.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-problem-disease-course.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-problem-origin-type.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-reaction-manifestation-code.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-requester-norm.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-score.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-scorecategory.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-severity.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-speech-therapy-pathology-situation-code.json ==
+INFORMATION: ValueSet/be-vs-speech-therapy-pathology-situation-code: ValueSet.compose.include[0]: The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-speech-therapy-pathology-situation-code' which has status 'fragment'
+
+
+== fsh-generated/resources/ValueSet-be-vs-toothnumber-bodysite.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-treatment-reason.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-vaccination-administration-route.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-vaccination-bodysite.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-vaccination-confirmation-status.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-vaccination-product.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-vaccination-reason-code.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-vaccination-status-reason.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-vaccine-code.json ==
+
+
+== fsh-generated/resources/ValueSet-be-vs-vaccine-target-disease.json ==
+INFORMATION: ValueSet/be-vs-vaccine-target-disease: ValueSet.compose.include[0]: The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccine-target-disease' which has status 'fragment'
+
+
+== fsh-generated/resources/ValueSet-eagreementadjudicationreason.json ==
+INFORMATION: ValueSet/eagreementadjudicationreason: ValueSet.compose.include[0]: The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/refusal-values' which has status 'fragment'
+INFORMATION: ValueSet/eagreementadjudicationreason: ValueSet.compose.include[1]: The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/waitingforinformation-values' which has status 'fragment'
+
+
+== fsh-generated/resources/ValueSet-eagreementmessage.json ==
+INFORMATION: ValueSet/eagreementmessage: ValueSet.compose.include[0]: The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/message-events' which has status 'fragment'
+
+
+== fsh-generated/resources/ValueSet-eagreementproductorservice.json ==
+INFORMATION: ValueSet/eagreementproductorservice: ValueSet.compose.include[0]: The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/nihdi-physiotherapy-pathologysituationcode' which has status 'fragment'
+INFORMATION: ValueSet/eagreementproductorservice: ValueSet.compose.include[1]: The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-speech-therapy-pathology-situation-code' which has status 'fragment'
+INFORMATION: ValueSet/eagreementproductorservice: ValueSet.compose.include[2]: The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/annex-types' which has status 'fragment'
+
+

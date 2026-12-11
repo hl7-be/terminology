@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="be-vs-patient-relationship-type"/>
+  <language value="en"/>
+  <extension url="http://hl7.org/fhir/StructureDefinition/artifact-relatedArtifact">
+    <valueRelatedArtifact>
+      <type value="predecessor"/>
+      <resource value="https://www.ehealth.fgov.be/standards/fhir/core/ValueSet/be-vs-patient-relationship-type"/>
+    </valueRelatedArtifact>
+  </extension>
+  <url value="https://www.ehealth.fgov.be/standards/fhir/terminology/ValueSet/be-vs-patient-relationship-type"/>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:oid:2.16.840.1.113883.4.642.40.200.11.48.28"/>
+  </identifier>
+  <version value="1.0.0"/>
+  <name value="BeVSPatientRelationshipType"/>
+  <title value="BeVSPatientRelationshipType"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-11T05:33:37+00:00"/>
+  <publisher value="eHealth Platform"/>
+  <contact>
+    <name value="eHealth Platform"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.ehealth.fgov.be/standards/fhir"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="support@be-ehealth-standards.atlassian.net"/>
+    </telecom>
+  </contact>
+  <contact>
+    <name value="Message Structure eHealth"/>
+    <telecom>
+      <system value="email"/>
+      <value value="support@be-ehealth-standards.atlassian.net"/>
+      <use value="work"/>
+    </telecom>
+  </contact>
+  <description value="Describes the patient relationship type (the relation between the patient and the person implied). First version, for the immediate needs of the allergy CareSet: the codes of VS_RelatedPerson v0.1 of the CareSet BeRelatedPersonBasic (hl7-be/core#171)."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="BE"/>
+      <display value="Belgium"/>
+    </coding>
+  </jurisdiction>
+  <copyright value="*   This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement&#xA;&#xA;*   The SNOMED International IPS Terminology is distributed by International Health Terminology Standards Development Organisation, trading as SNOMED International, and is subject the terms of the [Creative Commons Attribution 4.0 International Public License](https://creativecommons.org/licenses/by/4.0/). For more information, see [SNOMED IPS Terminology](https://www.snomed.org/snomed-ct/Other-SNOMED-products/international-patient-summary-terminology)&#xA;&#xA;*   The HL7 International IPS implementation guides incorporate SNOMED CT®, used by permission of the International Health Terminology Standards Development Organisation, trading as SNOMED International. SNOMED CT was originally created by the College of American Pathologists. SNOMED CT is a registered trademark of the International Health Terminology Standards Development Organisation, all rights reserved. Implementers of SNOMED CT should review [usage terms](https://www.snomed.org/get-snomed) or directly contact SNOMED International: info@snomed.org"/>
+  <compose>
+    <include>
+      <system value="http://snomed.info/sct"/>
+      <concept>
+        <code value="40683002"/>
+      </concept>
+      <concept>
+        <code value="66839005"/>
+      </concept>
+      <concept>
+        <code value="72705000"/>
+      </concept>
+      <concept>
+        <code value="41953004"/>
+      </concept>
+      <concept>
+        <code value="609005"/>
+      </concept>
+      <concept>
+        <code value="21464003"/>
+      </concept>
+      <concept>
+        <code value="90921004"/>
+      </concept>
+      <concept>
+        <code value="8458002"/>
+      </concept>
+      <concept>
+        <code value="38265003"/>
+      </concept>
+      <concept>
+        <code value="74128007"/>
+      </concept>
+      <concept>
+        <code value="30578000"/>
+      </concept>
+      <concept>
+        <code value="65412001"/>
+      </concept>
+      <concept>
+        <code value="262043009"/>
+      </concept>
+      <concept>
+        <code value="127848009"/>
+      </concept>
+      <concept>
+        <code value="127850001"/>
+      </concept>
+      <concept>
+        <code value="127849001"/>
+      </concept>
+      <concept>
+        <code value="67822003"/>
+      </concept>
+      <concept>
+        <code value="65616008"/>
+      </concept>
+      <concept>
+        <code value="66089001"/>
+      </concept>
+      <concept>
+        <code value="393547004"/>
+      </concept>
+      <concept>
+        <code value="394560000"/>
+      </concept>
+      <concept>
+        <code value="393549001"/>
+      </concept>
+      <concept>
+        <code value="39062003"/>
+      </concept>
+      <concept>
+        <code value="12241003"/>
+      </concept>
+      <concept>
+        <code value="31831004"/>
+      </concept>
+      <concept>
+        <code value="86764008"/>
+      </concept>
+      <concept>
+        <code value="8674003"/>
+      </concept>
+      <concept>
+        <code value="22573006"/>
+      </concept>
+      <concept>
+        <code value="375005"/>
+      </concept>
+      <concept>
+        <code value="70924004"/>
+      </concept>
+      <concept>
+        <code value="27733009"/>
+      </concept>
+      <concept>
+        <code value="88510002"/>
+      </concept>
+      <concept>
+        <code value="76087000"/>
+      </concept>
+      <concept>
+        <code value="46363003"/>
+      </concept>
+      <concept>
+        <code value="21093007"/>
+      </concept>
+      <concept>
+        <code value="45929001"/>
+      </concept>
+      <concept>
+        <code value="2272004"/>
+      </concept>
+      <concept>
+        <code value="38312007"/>
+      </concept>
+      <concept>
+        <code value="34871008"/>
+      </concept>
+      <concept>
+        <code value="113157001"/>
+      </concept>
+      <concept>
+        <code value="86372007"/>
+      </concept>
+      <concept>
+        <code value="70578009"/>
+      </concept>
+      <concept>
+        <code value="44181008"/>
+      </concept>
+      <concept>
+        <code value="72012000"/>
+      </concept>
+      <concept>
+        <code value="394566006"/>
+      </concept>
+      <concept>
+        <code value="394567002"/>
+      </concept>
+      <concept>
+        <code value="38048003"/>
+      </concept>
+      <concept>
+        <code value="25211005"/>
+      </concept>
+      <concept>
+        <code value="83559000"/>
+      </concept>
+      <concept>
+        <code value="34581001"/>
+      </concept>
+      <concept>
+        <code value="5161000124101"/>
+      </concept>
+      <concept>
+        <code value="5171000124108"/>
+      </concept>
+      <concept>
+        <code value="5181000124106"/>
+      </concept>
+      <concept>
+        <code value="1258960001"/>
+      </concept>
+      <concept>
+        <code value="1258961002"/>
+      </concept>
+      <concept>
+        <code value="1300179009"/>
+      </concept>
+      <concept>
+        <code value="1300180007"/>
+      </concept>
+      <concept>
+        <code value="303071001"/>
+      </concept>
+      <concept>
+        <code value="427568008"/>
+      </concept>
+      <concept>
+        <code value="113163005"/>
+      </concept>
+      <concept>
+        <code value="58626002"/>
+      </concept>
+      <concept>
+        <code value="133932002"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>
