@@ -219,6 +219,52 @@ parameters:
   auto-oid-root: 2.16.840.1.113883.4.642.40.200.11
   globals-in-artifacts: true
   term-params-in-artifacts: true
+  special-url:
+    # Core
+    - https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/be-cs-care-location
+    - https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-civilstate
+    - https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-contact-person
+    - https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-fed-country
+    - https://www.ehealth.fgov.be/standards/fhir/core/CodeSystem/cd-hcparty
+
+    # Core Clinical
+    - https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-bodysite
+    - https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-problem-category
+    - https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-problem-origin-type
+    - https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-score
+    - https://www.ehealth.fgov.be/standards/fhir/core-clinical/CodeSystem/be-cs-score-category
+
+    # MyCareNet
+    - https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/agreement-errors
+    - https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/agreement-types
+    - https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/annex-types
+    - https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/be-cs-holder-code-1
+    - https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/be-cs-holder-code-2
+    - https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/decision-values
+    - https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/message-events
+    - https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/nihdi-physiotherapy-pathologysituationcode
+    - https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/refusal-values
+    - https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/waitingforinformation-values
+
+    # NIHDI Terminology
+    - https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-exemption-code
+    - https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-norm-code
+    - https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-claim-transplantation-code
+    - https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-hospital-service-cd
+    - https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-input-type
+    - https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-manual-input-justification
+    - https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-media-type
+    - https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-id-doc-vignette-use-justification
+    - https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-requester-norm
+    - https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-speech-therapy-pathology-situation-code
+    - https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-treatment-reason
+
+    # Vaccination
+    - https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-administration-route
+    - https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-confirmation-status
+    - https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccination-status-reason
+    - https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccine-code
+    - https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccine-target-disease
 
   
 
