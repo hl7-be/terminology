@@ -1,0 +1,24 @@
+BeTerminology
+=========================================
+
+Generic: line 0, col 0, Warning - The IG's repository has 2 scripts or programs in sub-folders: utils/compare-expansions.py, utils/deploy/bundle_upload.py. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository (SECURITY)
+/work/fsh-generated/resources/ConceptMap-BeCMISOToothSnomedCT.json: line 1, col 15883, Warning - No definition could be found for URL value 'https://www.iso.org/standard/68292.html' (INVALID)
+/work/fsh-generated/resources/ConceptMap-BeCMISOToothSnomedCT.json: line 1, col 16055, Warning - No definition could be found for URL value 'https://www.iso.org/standard/68292.html' (INVALID)
+/work/fsh-generated/resources/ConceptMap-BeCMISOToothSnomedCT.json: line 1, col 21752, Warning - No definition could be found for URL value 'https://www.iso.org/standard/68292.html' (INVALID)
+/work/fsh-generated/resources/ConceptMap-BeCMISOToothSnomedCT.json: line 1, col 21700, Info - Target Code System http://snomed.info/sct is only supported on the terminology server, so the target codes are not validated for performance reasons (BUSINESSRULE)
+/work/fsh-generated/resources/ConceptMap-BeCMISOToothSnomedCT.json: line 1, col 25274, Info - Target Code System http://snomed.info/sct is only supported on the terminology server, so the target codes are not validated for performance reasons (BUSINESSRULE)
+/work/fsh-generated/resources/ValueSet-be-allergyintolerancecode.json: line 0, col 0, Info - The value set expansion is too large, and only a subset has been displayed (INFORMATIONAL)
+/work/fsh-generated/resources/ValueSet-be-causativeagent.json: line 0, col 0, Info - The value set expansion is too large, and only a subset has been displayed (INFORMATIONAL)
+/work/fsh-generated/resources/ValueSet-be-vs-decision-values.json: line 1, col 1321, Info - The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/decision-values' which has status 'fragment' (INVALID)
+/work/fsh-generated/resources/ValueSet-be-vs-eagreementerrors.json: line 1, col 1191, Info - The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/agreement-errors' which has status 'fragment' (INVALID)
+/work/fsh-generated/resources/ValueSet-be-vs-speech-therapy-pathology-situation-code.json: line 1, col 1112, Info - The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-speech-therapy-pathology-situation-code' which has status 'fragment' (INVALID)
+/work/fsh-generated/resources/ValueSet-be-vs-vaccine-target-disease.json: line 1, col 1090, Info - The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/vaccination/CodeSystem/be-cs-vaccine-target-disease' which has status 'fragment' (INVALID)
+/work/fsh-generated/resources/ValueSet-eagreementadjudicationreason.json: line 1, col 1291, Info - The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/refusal-values' which has status 'fragment' (INVALID)
+/work/fsh-generated/resources/ValueSet-eagreementadjudicationreason.json: line 1, col 1397, Info - The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/waitingforinformation-values' which has status 'fragment' (INVALID)
+/work/fsh-generated/resources/ValueSet-eagreementmessage.json: line 1, col 1700, Info - The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/message-events' which has status 'fragment' (INVALID)
+/work/fsh-generated/resources/ValueSet-eagreementproductorservice.json: line 1, col 1321, Info - The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/nihdi-physiotherapy-pathologysituationcode' which has status 'fragment' (INVALID)
+/work/fsh-generated/resources/ValueSet-eagreementproductorservice.json: line 1, col 1452, Info - The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/nihdi-terminology/CodeSystem/be-cs-speech-therapy-pathology-situation-code' which has status 'fragment' (INVALID)
+/work/fsh-generated/resources/ValueSet-eagreementproductorservice.json: line 1, col 1541, Info - The value set references CodeSystem 'https://www.ehealth.fgov.be/standards/fhir/mycarenet/CodeSystem/annex-types' which has status 'fragment' (INVALID)
+
+err = 0, warn = 4, info = 14, broken links = 0
+IG Publisher Version: 3.0.11
